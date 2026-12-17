@@ -24,7 +24,7 @@ const slots = {
 } as const satisfies Record<string, AdSlotConfig>;
 
 export const adsConfig = {
-  network: 'none' as const,
+  network: 'adsterra' as const,
   enabled: false,
   invokeBase: '',
   /** Site-wide full script URL. A slot `scriptSrc` overrides this. */
